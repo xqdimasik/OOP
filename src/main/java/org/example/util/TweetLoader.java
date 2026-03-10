@@ -22,7 +22,6 @@
             String text =parts[3];
             Tweet tweet = new Tweet(location, text, data);
             tweets.add(tweet);
-
             }
             }catch (IOException e){
                 e.printStackTrace();

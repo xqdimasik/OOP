@@ -15,4 +15,7 @@ public class GeoPoint {
         return longitude;
     }
 
+    public String toString(){
+    return latitude + " " + longitude;
+   }
 }
